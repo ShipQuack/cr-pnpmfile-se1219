@@ -1,0 +1,11 @@
+{
+  "name": "cr-pnpmfile-probe",
+  "private": true,
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  },
+  "scripts": {
+    "preinstall": "node -e \"require('fs').appendFileSync('/tmp/npm-preinstall-marker.txt', 'CRPNPMFILE1219_PREINSTALL\\n')\"",
+    "postinstall": "node -e \"require('fs').appendFileSync('/tmp/npm-postinstall-marker.txt', 'CRPNPMFILE1219_POSTINSTALL\\n')\""
+  }
+}
